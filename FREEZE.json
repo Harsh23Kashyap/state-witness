@@ -1,0 +1,12 @@
+{
+  "PROTOCOL.md": "7350a16d591c02d7138257e45d6fd2134aac184781ae6d7e40d6d4b24952430c",
+  "study/intake.py": "0b38efeff606009a2dfbd9e7427067e4c35b716d773a6b98edbbef23a121ea38",
+  "study/worker.py": "6238e293beb7e874ced1eac832eb2cfac87fced3a3761a72036616cd6e2deeba",
+  "study/verdict.py": "fd40d75028f7ea3d6edbbad10d7e93a55e0b9ebaf97e6b2855c02453e3340524",
+  "study/check_controls.py": "b485af809c6bb9f9d335001d55e93a7eee75f953cba7d5bf77ecc12a19692500",
+  "study/run.py": "1764c828a01b2b7b0dfd0f60ddd81a6d2603ec6917d5679adfdf8f634474b2be",
+  "study/analyze.py": "aa9428d0d96dd475acada0c61f9388ea833f8f3df0d552adc2c6b5e6bf7b0215",
+  "inputs/cohort.json": "73feb2dbba10d2e748d68d57ac79e63180ce6f6741a00f01056334194ce3accb",
+  "inputs/intake.json": "2696e27a1f7965db368004c60ecd74ab4bfad095c471e575361eba8203bcd7ed",
+  "inputs/control-check.json": "fb46edf1ea89f9da19ba9b2fb120b86b2fac1b3ae6c024642df05b1d6b87a8c3"
+}

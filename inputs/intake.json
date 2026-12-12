@@ -1,0 +1,28 @@
+{
+  "revision": "7f328668db983ff1d52deec102f65c4ca117e094",
+  "file_sha256": "69c5ba87b1f02424270aa427a4f3185f7a4f82af8682a942b5056d7d6876a3ec",
+  "bytes": 223306899,
+  "rows": 93456,
+  "forward_rows": 29945,
+  "eligible_rows": 12240,
+  "eligible_code_clusters": 3420,
+  "static_exclusions": {
+    "no recognized literal state claims": 4898,
+    "top level": 3418,
+    "call": 1667,
+    "import": 3362,
+    "unsupported syntax": 1040,
+    "answer input differs": 443,
+    "attribute": 1174,
+    "private name": 497,
+    "nested function": 696,
+    "function signature": 454,
+    "unsupported literal": 33,
+    "unterminated string literal (detected at line 1) (<unknown>, line 1)": 20,
+    "answer assertion": 2,
+    "answer comparison": 1
+  },
+  "selected_rows": 128,
+  "selected_claims": 807,
+  "source_programs_executed": 0
+}

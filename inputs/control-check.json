@@ -1,0 +1,52 @@
+{
+  "fixtures": [
+    {
+      "fixture": "overwritten",
+      "states": [
+        "trace_match",
+        "no_trace_match"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "alias",
+      "states": [
+        "trace_match",
+        "trace_match"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "loop",
+      "states": [
+        "trace_match",
+        "no_trace_match"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "tuple",
+      "states": [
+        "trace_match",
+        "no_trace_match"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "dictionary",
+      "states": [
+        "trace_match"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "opaque",
+      "states": [
+        "unsupported"
+      ],
+      "passed": true
+    }
+  ],
+  "span_roundtrip": true,
+  "source_programs_executed": 0
+}

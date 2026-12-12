@@ -1,0 +1,63 @@
+{
+  "paper_url": "https://arxiv.org/pdf/2406.01006v2",
+  "paper_sha256": "1947e7f99436cfad58cdf1c7d40d1fbdda9a3445902e2dd4ed5dac9f74228bac",
+  "pages": 27,
+  "extracted_lines": 1699,
+  "read_ranges": [
+    [
+      1,
+      155
+    ],
+    [
+      156,
+      330
+    ],
+    [
+      331,
+      520
+    ],
+    [
+      521,
+      720
+    ],
+    [
+      721,
+      930
+    ],
+    [
+      931,
+      1130
+    ],
+    [
+      1131,
+      1320
+    ],
+    [
+      1321,
+      1510
+    ],
+    [
+      1511,
+      1699
+    ]
+  ],
+  "read_to_eof": true,
+  "rendered_pages_inspected": [
+    6,
+    15
+  ],
+  "figures_not_digitized": true,
+  "upstream_commit": "edc4ad39643b102ec9ccd5d1cdc3448a5c1c1023",
+  "upstream_read": [
+    "experiments/README.md",
+    "LICENSE",
+    "experiments/process_cruxeval.py",
+    "experiments/cruxeval_utils.py",
+    "experiments/construct_trace.py",
+    "src/prompts.py"
+  ],
+  "partial_reads": [
+    "experiments/trace_evalplus.py first100lines"
+  ],
+  "unread": "All other upstream paths; no exhaustive repository-read claim."
+}
