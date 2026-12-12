@@ -1,0 +1,17 @@
+{
+  "app.mjs": "b091c1773a3df16a9ea2b11fa0fddee6d178a6c74539903233e438f5ad5107b0",
+  "engine.mjs": "71708ff733cdea4ea03cefce99c3967bc8cd537a305cf0dc954630bd4ba22f11",
+  "evidence.json": "4ea5e82e537c25e71bf082de9512474b7eebc86531123e93dfa9b7c442ae4474",
+  "fonts/chivo/OFL.txt": "c9b69fa18c372df2b187b49efc57b1ea643b86a938e5af32f6b5a7af1017c891",
+  "fonts/chivo/SOURCE.txt": "8d41537086dfd394f4b76b6b238680fb298a18c3c21122885e744e6fb5f08810",
+  "fonts/chivo/chivo-italic-100-900-latin.woff2": "aa6327d94b61594d916c48c488d48b30b6aef3ebeb73aa4bd579825ad8c5e84f",
+  "fonts/chivo/chivo-normal-100-900-latin.woff2": "4b1f32027ce991997893f63a6b3bfd6ed887f1628b7baa2d3390d86bc67f6e28",
+  "fonts/chivo/font-face.css": "9daaa6dc8e64ae98c445c42ce42af490783b549b15c73783b74c4c954a9e0013",
+  "fonts/newsreader/OFL.txt": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8",
+  "fonts/newsreader/SOURCE.txt": "ac6e329920f5b97f3f37471efacc5e1d8ee56b77ee478a027d4f342bdd28b140",
+  "fonts/newsreader/font-face.css": "33f8a5b9abfe94478e4c37cf7d19290beaa9dbb00f9018f19e48a1163ee18582",
+  "fonts/newsreader/newsreader-italic-200-800-latin.woff2": "a99fb127682b9af538780d21420037452197b0d37dfd273eb108f8a3665d5501",
+  "fonts/newsreader/newsreader-normal-200-800-latin.woff2": "01817351be3edfc1714fe6d60ddea6a22a169a5ebd033b50c7f9495e5d9c386a",
+  "index.html": "d0e371d5bd53c93bc45ad0f4b47da8593d510b8ed5711c5417013d9330a2518c",
+  "style.css": "57b8c0834ce45c8469899c3c3a6e8fe168a951b8e2c10bf33609aa8c4e245dd7"
+}

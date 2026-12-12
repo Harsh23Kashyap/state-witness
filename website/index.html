@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>State Witness — look past the answer</title>
+    <meta
+      name="description"
+      content="Review literal state claims in released SemCoder explanations against saved execution evidence."
+    />
+    <link rel="stylesheet" href="style.css?v=2" />
+    <script type="module" src="app.mjs?v=2"></script>
+  </head>
+  <body>
+    <a class="skip" href="#review">Skip to review desk</a>
+    <header>
+      <a class="brand" href="#"
+        ><svg viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M3 6h22M3 14h22M3 22h22M10 3v22" />
+          <circle cx="20" cy="14" r="4" /></svg
+        >State Witness</a
+      >
+      <nav aria-label="Main">
+        <a href="#review">Review desk</a><a href="#study">Study</a
+        ><a href="https://github.com/Harsh23Kashyap/state-witness"
+          >Repository ↗</a
+        >
+      </nav>
+      <button id="theme" aria-label="Use light theme">Light</button>
+    </header>
+    <main id="ui-content">
+      <section class="opening">
+        <div>
+          <p class="eyebrow">Execution evidence / annotation review</p>
+          <h1>Look past<br />the <em>answer.</em></h1>
+          <p class="lede">
+            The final output can be right.<br />The intermediate story can still
+            differ.
+          </p>
+          <a class="primary link-button" href="#review"
+            >Inspect a flagged explanation <span aria-hidden="true">↓</span></a
+          >
+          <p class="attribution">
+            A bounded extension of Ding et al.’s
+            <a href="https://arxiv.org/abs/2406.01006v2">SemCoder</a>
+            process-supervision question.
+          </p>
+        </div>
+        <div class="census">
+          <div class="census-heading">
+            <h2>128 answers matched.</h2>
+            <p>
+              Two explanations had captured-state mismatches.<br />One had
+              claims outside the captured scope.
+            </p>
+          </div>
+          <div
+            id="case-map"
+            aria-label="Select one of the 128 studied explanations"
+          ></div>
+          <div class="legend">
+            <span><i class="match"></i>No mismatch observed · 125</span
+            ><span><i class="flag"></i>Review flagged · 2</span
+            ><span><i class="unknown"></i>Unresolved · 1</span>
+          </div>
+          <p class="small">
+            A tile is one selected explanation. This is a narrow check of
+            literal claims, not a certificate of correct reasoning.
+          </p>
+        </div>
+      </section>
+      <div id="loading" role="status">Loading saved evidence…</div>
+      <button id="retry" hidden>Retry saved evidence</button>
+      <div id="application" hidden>
+        <section id="review" tabindex="-1">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">The review desk</p>
+              <h2>What did the code actually do?</h2>
+            </div>
+            <p>
+              Choose a claim. Compare it with the recorded locals.<br />Original
+              evidence stays fixed.
+            </p>
+          </div>
+          <div class="presets" role="group" aria-label="Examples">
+            <button data-example="fwd_mnl_80074_ipt5">
+              The loop that already ended</button
+            ><button data-example="fwd_mnl_124309_ipt2">
+              A list changes during iteration</button
+            ><button data-example="fwd_mnl_46573_ipt1">
+              A scope we did not capture
+            </button>
+          </div>
+          <div class="desk">
+            <aside>
+              <label
+                >Find an explanation<input
+                  type="search"
+                  id="search"
+                  placeholder="Function or record ID" /></label
+              ><label
+                >Disposition<select id="filter">
+                  <option value="all">All 128 explanations</option>
+                  <option value="flagged">Flagged for review</option>
+                  <option value="unsupported">Outside captured scope</option>
+                  <option value="observed">No mismatch observed</option>
+                </select></label
+              >
+              <p id="case-count" role="status" class="small"></p>
+              <div id="case-list"></div>
+              <button id="more" hidden>Show 20 more</button
+              ><a class="small" href="#selected"
+                >Skip to selected explanation</a
+              >
+            </aside>
+            <article id="selected" tabindex="-1">
+              <div class="case-heading">
+                <div>
+                  <p class="eyebrow" id="case-id"></p>
+                  <h3 id="case-title"></h3>
+                </div>
+                <span id="case-badge" class="badge"></span>
+              </div>
+              <div class="outcome">
+                <div>
+                  <span>Released / recorded answer</span
+                  ><strong id="output"></strong>
+                </div>
+                <p id="gate-summary"></p>
+              </div>
+              <div class="evidence-grid">
+                <div class="source-pane">
+                  <h4>Released function</h4>
+                  <pre
+                    id="code"
+                    role="region"
+                    aria-label="Released source with recorded current line"
+                  ></pre>
+                  <p class="input-label">Input <code id="input"></code></p>
+                  <div class="playbar">
+                    <button id="play">Play captured states</button
+                    ><button id="next">Next capture</button
+                    ><button id="reset">Reset</button>
+                  </div>
+                  <label class="slider-label" for="cursor"
+                    >Capture <output id="cursor-value"></output></label
+                  ><input type="range" id="cursor" min="0" value="0" step="1" />
+                  <p id="capture-state" role="status" class="small"></p>
+                  <div
+                    id="locals"
+                    role="region"
+                    aria-label="Captured main-function locals"
+                  ></div>
+                </div>
+                <div class="claim-pane">
+                  <div class="claim-heading">
+                    <h4>Recognized state claims</h4>
+                    <span id="claim-count" class="small"></span>
+                  </div>
+                  <div id="claims"></div>
+                  <section
+                    class="claim-detail"
+                    aria-label="Selected claim evidence"
+                  >
+                    <p id="claim-status" role="status"></p>
+                    <blockquote id="excerpt"></blockquote>
+                    <p id="claim-evidence" class="small"></p>
+                    <button id="jump">
+                      Jump to first exact representation
+                    </button>
+                  </section>
+                </div>
+              </div>
+              <details>
+                <summary>Read the original explanation</summary>
+                <p class="small">
+                  Original released text. Only the recognized literal claims are
+                  checked; the rest of the prose is unverified.
+                </p>
+                <pre id="original"></pre>
+              </details>
+              <details>
+                <summary>Source, execution and limits</summary>
+                <div id="provenance" class="small"></div>
+              </details>
+              <div class="review-note">
+                <label for="note"
+                  >Your review note
+                  <span>Saved only in this browser</span></label
+                ><textarea
+                  id="note"
+                  rows="3"
+                  maxlength="6000"
+                  placeholder="What would you check before keeping this annotation?"
+                ></textarea>
+                <div class="note-actions">
+                  <button id="save">Save note</button
+                  ><button id="clear">Clear</button
+                  ><button id="undo" disabled>Undo clear</button
+                  ><button id="edit">Open note editor</button
+                  ><button id="export" class="primary">
+                    Export evidence + note
+                  </button>
+                </div>
+                <p id="note-state" role="status" class="small"></p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="study">
+          <div>
+            <p class="eyebrow">What the study found</p>
+            <h2>Output checks miss<br /><em>some of the story.</em></h2>
+            <p>
+              All 128 selected functions reproduced their released final
+              answers. Eight literal claims in two explanations had no match in
+              captured main-function states; three generator-scope claims
+              remained unsupported.
+            </p>
+            <p>
+              That is a review signal, not a model improvement. A matching value
+              can still appear at the wrong point in the explanation.
+            </p>
+            <a
+              href="https://github.com/Harsh23Kashyap/state-witness/blob/main/FINDINGS.md"
+              >Read the findings ↗</a
+            >
+          </div>
+          <div>
+            <h3 class="small-heading">807 recognized literal claims</h3>
+            <svg
+              id="claim-chart"
+              viewBox="0 0 540 180"
+              role="img"
+              aria-label="796 trace matches, 8 no trace matches and 3 unsupported claims"
+            ></svg>
+            <p class="small">
+              Width reflects count. Small categories are listed below the bar so
+              they remain readable.
+            </p>
+            <details>
+              <summary>Selection and coverage</summary>
+              <p>
+                All 93,456 released PyX rows were parsed. Of 29,945 forward
+                monologues, 12,240 rows across 3,420 distinct functions met the
+                static syntax and literal-claim gates. One input per function
+                and then 128 functions were chosen by frozen hashes before
+                execution. The 1.56% flagged-row rate describes this supported
+                sample, not all PyX.
+              </p>
+              <p>
+                Only explicit variable/literal assignments in Execution
+                Simulation sections are extracted. Abstract properties,
+                paraphrases and most prose remain unchecked. Generator frames
+                are outside the captured main-function scope.
+              </p>
+            </details>
+            <details>
+              <summary>Validation and uncertainty</summary>
+              <p>
+                A separate implementation reconstructed all 807 claim
+                comparisons from saved state changes. Fresh-process replay
+                reproduced all 128 outputs and dispositions. Six authored
+                fixtures check overwritten values, alias mutation, loops,
+                tuple/list distinctions, integer-key dictionaries and opaque
+                iterators.
+              </p>
+              <p>
+                The descriptive Wilson 95% interval for 2/128 is 0.43–5.52%. It
+                does not establish representative prevalence or detection
+                accuracy. A trace match is an observed value, not a proof of
+                causal or chronological correctness.
+              </p>
+            </details>
+            <details>
+              <summary>Source and preserved history</summary>
+              <p>
+                The protocol and cohort were frozen at commit 903ad1d. PyX
+                revision 7f328668 is pinned with full file and row hashes. The
+                source paper is SemCoder, NeurIPS 2024, arXiv v2. Original MIT
+                notices remain with the released data. First results are sealed;
+                the initial authored-control callback failure was fixed before
+                source execution. No SemCoder checkpoint was run, and no
+                retraining or code-generation gain was tested.
+              </p>
+              <p>
+                <a
+                  href="https://github.com/Harsh23Kashyap/state-witness/blob/main/PROTOCOL.md"
+                  >Protocol</a
+                >
+                ·
+                <a href="https://huggingface.co/datasets/semcoder/pyx"
+                  >PyX source</a
+                >
+                ·
+                <a href="https://github.com/ARiSE-Lab/SemCoder"
+                  >Original implementation</a
+                >
+              </p>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      Study and application by Harsh Kashyap.
+      <a href="https://github.com/Harsh23Kashyap/state-witness"
+        >Code &amp; saved evidence</a
+      ><a href="#">Back to top</a>
+    </footer>
+    <dialog id="ui-editor-modal">
+      <form method="dialog">
+        <h2>Review note editor</h2>
+        <p>This edits your note, not the recorded evidence.</p>
+        <label for="editor-note">Review note</label
+        ><textarea id="editor-note" rows="7" maxlength="6000"></textarea
+        ><button value="cancel">Cancel</button
+        ><button id="apply" value="apply" class="primary">Apply note</button>
+      </form>
+    </dialog>
+    <div id="ui-toolbar">
+      <button id="text-size" aria-label="Increase text size">A+</button>
+    </div>
+    <noscript
+      >The review desk needs JavaScript. The linked repository contains the
+      saved evidence.</noscript
+    >
+  </body>
+</html>
