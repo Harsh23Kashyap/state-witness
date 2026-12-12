@@ -1,0 +1,6 @@
+{
+  "rows": 128,
+  "all_outputs_and_claim_dispositions_equal": true,
+  "fresh_processes": 128,
+  "independent_numerical_oracle": false
+}

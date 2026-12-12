@@ -1,0 +1,8 @@
+{
+  "rows_accounted": 128,
+  "checked_claims": 807,
+  "trace_state_reconstruction": "passed",
+  "source_span_roundtrip": "passed",
+  "frozen_files": "unchanged",
+  "independent_code_not_independent_execution_oracle": true
+}

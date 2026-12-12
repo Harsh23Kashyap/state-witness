@@ -1,0 +1,128 @@
+{"id": "fwd_mnl_97113_ipt1", "output_literal": "'eetoCteeL'", "verdict_equal": true, "trace_events": 37}
+{"id": "fwd_mnl_60196_ipt7", "output_literal": "'pmnohtyp'", "verdict_equal": true, "trace_events": 20}
+{"id": "fwd_mnl_34243_ipt7", "output_literal": "{}", "verdict_equal": true, "trace_events": 103}
+{"id": "fwd_mnl_21931_ipt8", "output_literal": "77.16666666666667", "verdict_equal": true, "trace_events": 21}
+{"id": "fwd_mnl_62206_ipt9", "output_literal": "3", "verdict_equal": true, "trace_events": 161}
+{"id": "fwd_mnl_47644_ipt1", "output_literal": "165.0", "verdict_equal": true, "trace_events": 32}
+{"id": "fwd_mnl_138731_ipt0", "output_literal": "2", "verdict_equal": true, "trace_events": 252}
+{"id": "fwd_mnl_39319_ipt4", "output_literal": "(1, 85.0)", "verdict_equal": true, "trace_events": 49}
+{"id": "fwd_mnl_22405_ipt9", "output_literal": "{}", "verdict_equal": true, "trace_events": 13}
+{"id": "fwd_mnl_95576_ipt1", "output_literal": "30", "verdict_equal": true, "trace_events": 151}
+{"id": "fwd_mnl_9357_ipt3", "output_literal": "(-10, True)", "verdict_equal": true, "trace_events": 31}
+{"id": "fwd_mnl_52442_ipt8", "output_literal": "630", "verdict_equal": true, "trace_events": 103}
+{"id": "fwd_mnl_6207_ipt10", "output_literal": "16", "verdict_equal": true, "trace_events": 348}
+{"id": "fwd_mnl_88731_ipt10", "output_literal": "[4, 4, 5, 8, 10, 14, 17, 18, 18]", "verdict_equal": true, "trace_events": 142}
+{"id": "fwd_mnl_144374_ipt2", "output_literal": "([3, 1, 55, 1, 3], [22, 0, 6, 0])", "verdict_equal": true, "trace_events": 174}
+{"id": "fwd_mnl_6333_ipt2", "output_literal": "2.0", "verdict_equal": true, "trace_events": 176}
+{"id": "fwd_mnl_19184_ipt4", "output_literal": "{4: 3}", "verdict_equal": true, "trace_events": 215}
+{"id": "fwd_mnl_10284_ipt4", "output_literal": "([], [])", "verdict_equal": true, "trace_events": 17}
+{"id": "fwd_mnl_47596_ipt1", "output_literal": "'Package: \\nVersion: \\nAuthor: \\nDescription: '", "verdict_equal": true, "trace_events": 48}
+{"id": "fwd_mnl_85168_ipt5", "output_literal": "30.0", "verdict_equal": true, "trace_events": 27}
+{"id": "fwd_mnl_38434_ipt2", "output_literal": "(10, 405)", "verdict_equal": true, "trace_events": 140}
+{"id": "fwd_mnl_67367_ipt6", "output_literal": "'C'", "verdict_equal": true, "trace_events": 37}
+{"id": "fwd_mnl_118135_ipt4", "output_literal": "400", "verdict_equal": true, "trace_events": 164}
+{"id": "fwd_mnl_61059_ipt8", "output_literal": "72", "verdict_equal": true, "trace_events": 1103}
+{"id": "fwd_mnl_40083_ipt5", "output_literal": "2", "verdict_equal": true, "trace_events": 26}
+{"id": "fwd_mnl_111793_ipt2", "output_literal": "90.8", "verdict_equal": true, "trace_events": 34}
+{"id": "fwd_mnl_149837_ipt5", "output_literal": "[1, 2, 3, 1, 1, 2, 1, 1, 1, 1, 1]", "verdict_equal": true, "trace_events": 220}
+{"id": "fwd_mnl_17094_ipt10", "output_literal": "50", "verdict_equal": true, "trace_events": 145}
+{"id": "fwd_mnl_31736_ipt8", "output_literal": "[16, 9, 4]", "verdict_equal": true, "trace_events": 104}
+{"id": "fwd_mnl_59448_ipt4", "output_literal": "[18]", "verdict_equal": true, "trace_events": 106}
+{"id": "fwd_mnl_132650_ipt6", "output_literal": "'PyWt'", "verdict_equal": true, "trace_events": 10}
+{"id": "fwd_mnl_85180_ipt0", "output_literal": "3.2", "verdict_equal": true, "trace_events": 79}
+{"id": "fwd_mnl_58723_ipt6", "output_literal": "'knows'", "verdict_equal": true, "trace_events": 55}
+{"id": "fwd_mnl_94061_ipt7", "output_literal": "20", "verdict_equal": true, "trace_events": 251}
+{"id": "fwd_mnl_24883_ipt9", "output_literal": "6", "verdict_equal": true, "trace_events": 203}
+{"id": "fwd_mnl_137556_ipt10", "output_literal": "[2, 6, 5, 5, 6, 6, 5, 5, 4]", "verdict_equal": true, "trace_events": 159}
+{"id": "fwd_mnl_76760_ipt0", "output_literal": "2", "verdict_equal": true, "trace_events": 67}
+{"id": "fwd_mnl_108525_ipt3", "output_literal": "0", "verdict_equal": true, "trace_events": 13}
+{"id": "fwd_mnl_63488_ipt1", "output_literal": "True", "verdict_equal": true, "trace_events": 144}
+{"id": "fwd_mnl_88938_ipt1", "output_literal": "1", "verdict_equal": true, "trace_events": 95}
+{"id": "fwd_mnl_134685_ipt3", "output_literal": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]", "verdict_equal": true, "trace_events": 260}
+{"id": "fwd_mnl_82705_ipt0", "output_literal": "(4, 3)", "verdict_equal": true, "trace_events": 23}
+{"id": "fwd_mnl_124309_ipt2", "output_literal": "1", "verdict_equal": true, "trace_events": 113}
+{"id": "fwd_mnl_132234_ipt1", "output_literal": "[]", "verdict_equal": true, "trace_events": 93}
+{"id": "fwd_mnl_136456_ipt0", "output_literal": "True", "verdict_equal": true, "trace_events": 313}
+{"id": "fwd_mnl_125624_ipt1", "output_literal": "4", "verdict_equal": true, "trace_events": 88}
+{"id": "fwd_mnl_103332_ipt2", "output_literal": "'hot-dish'", "verdict_equal": true, "trace_events": 157}
+{"id": "fwd_mnl_69279_ipt1", "output_literal": "{'return': 0, 'list': []}", "verdict_equal": true, "trace_events": 27}
+{"id": "fwd_mnl_47070_ipt0", "output_literal": "6", "verdict_equal": true, "trace_events": 168}
+{"id": "fwd_mnl_8042_ipt10", "output_literal": "91", "verdict_equal": true, "trace_events": 91}
+{"id": "fwd_mnl_79578_ipt8", "output_literal": "{'active_count': 0, 'inactive_count': 8}", "verdict_equal": true, "trace_events": 156}
+{"id": "fwd_mnl_105768_ipt4", "output_literal": "[0, 1, 0, 0, 0, 1, 0]", "verdict_equal": true, "trace_events": 228}
+{"id": "fwd_mnl_141150_ipt8", "output_literal": "{'city': 'Nek'}", "verdict_equal": true, "trace_events": 37}
+{"id": "fwd_mnl_79013_ipt5", "output_literal": "['A', 'C']", "verdict_equal": true, "trace_events": 199}
+{"id": "fwd_mnl_1397_ipt1", "output_literal": "{}", "verdict_equal": true, "trace_events": 13}
+{"id": "fwd_mnl_110773_ipt3", "output_literal": "'programm{{g'", "verdict_equal": true, "trace_events": 23}
+{"id": "fwd_mnl_81242_ipt3", "output_literal": "43.8", "verdict_equal": true, "trace_events": 261}
+{"id": "fwd_mnl_11094_ipt1", "output_literal": "45", "verdict_equal": true, "trace_events": 160}
+{"id": "fwd_mnl_79730_ipt8", "output_literal": "[7, 7, 10, 7, 21, 33, 18, 7, 33]", "verdict_equal": true, "trace_events": 332}
+{"id": "fwd_mnl_105255_ipt10", "output_literal": "22", "verdict_equal": true, "trace_events": 109}
+{"id": "fwd_mnl_60286_ipt6", "output_literal": "[11, 14, 13, 8, 7, 8, 9, 10]", "verdict_equal": true, "trace_events": 201}
+{"id": "fwd_mnl_80422_ipt2", "output_literal": "('56', 'XYZ', None, None)", "verdict_equal": true, "trace_events": 34}
+{"id": "fwd_mnl_37610_ipt7", "output_literal": "3", "verdict_equal": true, "trace_events": 407}
+{"id": "fwd_mnl_130187_ipt6", "output_literal": "[0, 1, 1, 1, 2, 2, 3]", "verdict_equal": true, "trace_events": 73}
+{"id": "fwd_mnl_208_ipt2", "output_literal": "{}", "verdict_equal": true, "trace_events": 15}
+{"id": "fwd_mnl_92030_ipt2", "output_literal": "22", "verdict_equal": true, "trace_events": 16}
+{"id": "fwd_mnl_7724_ipt3", "output_literal": "10", "verdict_equal": true, "trace_events": 16}
+{"id": "fwd_mnl_63617_ipt6", "output_literal": "[]", "verdict_equal": true, "trace_events": 18}
+{"id": "fwd_mnl_36490_ipt2", "output_literal": "10", "verdict_equal": true, "trace_events": 80}
+{"id": "fwd_mnl_92631_ipt1", "output_literal": "33", "verdict_equal": true, "trace_events": 108}
+{"id": "fwd_mnl_26581_ipt6", "output_literal": "[-1, 0, 2, 4, 3, -1, -1, -1, -1]", "verdict_equal": true, "trace_events": 224}
+{"id": "fwd_mnl_98167_ipt4", "output_literal": "{2: 3, 4: 3, 1: 2}", "verdict_equal": true, "trace_events": 144}
+{"id": "fwd_mnl_122998_ipt6", "output_literal": "[]", "verdict_equal": true, "trace_events": 221}
+{"id": "fwd_mnl_118421_ipt5", "output_literal": "302", "verdict_equal": true, "trace_events": 18}
+{"id": "fwd_mnl_60227_ipt8", "output_literal": "48", "verdict_equal": true, "trace_events": 118}
+{"id": "fwd_mnl_81118_ipt3", "output_literal": "[36, 48, 72, 144, 72, 48]", "verdict_equal": true, "trace_events": 114}
+{"id": "fwd_mnl_88118_ipt5", "output_literal": "[15, 15, 19, 20]", "verdict_equal": true, "trace_events": 105}
+{"id": "fwd_mnl_12603_ipt5", "output_literal": "(2, 3)", "verdict_equal": true, "trace_events": 103}
+{"id": "fwd_mnl_80074_ipt5", "output_literal": "11", "verdict_equal": true, "trace_events": 217}
+{"id": "fwd_mnl_51944_ipt1", "output_literal": "[92, 89, 88]", "verdict_equal": true, "trace_events": 23}
+{"id": "fwd_mnl_32626_ipt10", "output_literal": "{'w': 3, 'o': 2, 'r': 1, 'l': 2, 'd': 1}", "verdict_equal": true, "trace_events": 209}
+{"id": "fwd_mnl_61184_ipt8", "output_literal": "[]", "verdict_equal": true, "trace_events": 104}
+{"id": "fwd_mnl_120672_ipt2", "output_literal": "{'TOKEN': 'token123', 'ORG': 'company'}", "verdict_equal": true, "trace_events": 43}
+{"id": "fwd_mnl_72252_ipt10", "output_literal": "0.013333333333333334", "verdict_equal": true, "trace_events": 18}
+{"id": "fwd_mnl_33165_ipt0", "output_literal": "7", "verdict_equal": true, "trace_events": 255}
+{"id": "fwd_mnl_32263_ipt3", "output_literal": "0", "verdict_equal": true, "trace_events": 15}
+{"id": "fwd_mnl_122566_ipt10", "output_literal": "[4, 12, 2, 10, 2, 2]", "verdict_equal": true, "trace_events": 74}
+{"id": "fwd_mnl_74221_ipt5", "output_literal": "{'': 'aboutcg:'}", "verdict_equal": true, "trace_events": 68}
+{"id": "fwd_mnl_32696_ipt6", "output_literal": "'41'", "verdict_equal": true, "trace_events": 107}
+{"id": "fwd_mnl_3689_ipt2", "output_literal": "'Passwords do not match.'", "verdict_equal": true, "trace_events": 14}
+{"id": "fwd_mnl_103074_ipt2", "output_literal": "['Ao5the5 - 0', 'AoA - 0']", "verdict_equal": true, "trace_events": 157}
+{"id": "fwd_mnl_146375_ipt5", "output_literal": "[5, 0, 4, 30, 27, 7, 5, 30]", "verdict_equal": true, "trace_events": 255}
+{"id": "fwd_mnl_148398_ipt3", "output_literal": "3", "verdict_equal": true, "trace_events": 394}
+{"id": "fwd_mnl_137363_ipt5", "output_literal": "79.33333333333333", "verdict_equal": true, "trace_events": 32}
+{"id": "fwd_mnl_96124_ipt7", "output_literal": "'Hello'", "verdict_equal": true, "trace_events": 19}
+{"id": "fwd_mnl_21438_ipt9", "output_literal": "0.0", "verdict_equal": true, "trace_events": 25}
+{"id": "fwd_mnl_64994_ipt3", "output_literal": "84.75", "verdict_equal": true, "trace_events": 24}
+{"id": "fwd_mnl_81995_ipt11", "output_literal": "(4, 4)", "verdict_equal": true, "trace_events": 208}
+{"id": "fwd_mnl_84444_ipt0", "output_literal": "2", "verdict_equal": true, "trace_events": 70}
+{"id": "fwd_mnl_107828_ipt2", "output_literal": "'c4d1'", "verdict_equal": true, "trace_events": 111}
+{"id": "fwd_mnl_99850_ipt0", "output_literal": "[[3, 3, 3], [6, 6, 6], [9, 9, 9]]", "verdict_equal": true, "trace_events": 82}
+{"id": "fwd_mnl_6497_ipt0", "output_literal": "{'a': 3, 'b': 2, 'c': 1}", "verdict_equal": true, "trace_events": 106}
+{"id": "fwd_mnl_136267_ipt9", "output_literal": "[]", "verdict_equal": true, "trace_events": 75}
+{"id": "fwd_mnl_57882_ipt1", "output_literal": "0", "verdict_equal": true, "trace_events": 15}
+{"id": "fwd_mnl_75544_ipt1", "output_literal": "6.533333333333333", "verdict_equal": true, "trace_events": 17}
+{"id": "fwd_mnl_125131_ipt3", "output_literal": "'listchartsclit'", "verdict_equal": true, "trace_events": 17}
+{"id": "fwd_mnl_142595_ipt2", "output_literal": "'http://127.0..1:8081'", "verdict_equal": true, "trace_events": 11}
+{"id": "fwd_mnl_100228_ipt0", "output_literal": "3.4", "verdict_equal": true, "trace_events": 78}
+{"id": "fwd_mnl_4084_ipt1", "output_literal": "[]", "verdict_equal": true, "trace_events": 20}
+{"id": "fwd_mnl_143238_ipt6", "output_literal": "'Player 2 wins'", "verdict_equal": true, "trace_events": 24}
+{"id": "fwd_mnl_121676_ipt1", "output_literal": "100", "verdict_equal": true, "trace_events": 56}
+{"id": "fwd_mnl_119966_ipt5", "output_literal": "{'file1': 1, 'file2': 1}", "verdict_equal": true, "trace_events": 57}
+{"id": "fwd_mnl_4143_ipt1", "output_literal": "{}", "verdict_equal": true, "trace_events": 36}
+{"id": "fwd_mnl_39356_ipt3", "output_literal": "None", "verdict_equal": true, "trace_events": 31}
+{"id": "fwd_mnl_149455_ipt6", "output_literal": "[1, 2, 3, 4]", "verdict_equal": true, "trace_events": 111}
+{"id": "fwd_mnl_42613_ipt0", "output_literal": "[0.1, 0.2, 0.3]", "verdict_equal": true, "trace_events": 102}
+{"id": "fwd_mnl_4141_ipt10", "output_literal": "('', '', '', '')", "verdict_equal": true, "trace_events": 35}
+{"id": "fwd_mnl_101809_ipt4", "output_literal": "11", "verdict_equal": true, "trace_events": 118}
+{"id": "fwd_mnl_139282_ipt1", "output_literal": "{'result': None}", "verdict_equal": true, "trace_events": 17}
+{"id": "fwd_mnl_21386_ipt1", "output_literal": "6", "verdict_equal": true, "trace_events": 203}
+{"id": "fwd_mnl_46573_ipt1", "output_literal": "'thisIsASample'", "verdict_equal": true, "trace_events": 27}
+{"id": "fwd_mnl_43237_ipt9", "output_literal": "[0, 0, 0, 0, 0, 0]", "verdict_equal": true, "trace_events": 113}
+{"id": "fwd_mnl_9009_ipt2", "output_literal": "9", "verdict_equal": true, "trace_events": 73}
+{"id": "fwd_mnl_10596_ipt8", "output_literal": "'/api-{r.cv'", "verdict_equal": true, "trace_events": 11}
+{"id": "fwd_mnl_31557_ipt6", "output_literal": "28", "verdict_equal": true, "trace_events": 112}
+{"id": "fwd_mnl_60355_ipt3", "output_literal": "0", "verdict_equal": true, "trace_events": 13}
+{"id": "fwd_mnl_65048_ipt0", "output_literal": "17.5", "verdict_equal": true, "trace_events": 110}
+{"id": "fwd_mnl_64164_ipt0", "output_literal": "{'x': 5, 'y': 145, 'z': 4}", "verdict_equal": true, "trace_events": 88}

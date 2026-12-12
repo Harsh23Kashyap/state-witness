@@ -1,0 +1,28 @@
+{
+  "rows": 128,
+  "statuses": {
+    "completed": 128
+  },
+  "paired_dispositions": {
+    "accepted / no_mismatch_observed": 125,
+    "accepted / rejected": 2,
+    "accepted / unresolved": 1
+  },
+  "claim_counts": {
+    "trace_match": 796,
+    "no_trace_match": 8,
+    "unsupported": 3
+  },
+  "final_accepted": 128,
+  "final_accepted_with_no_trace_match": 2,
+  "descriptive_wilson95": [
+    0.004295449710144082,
+    0.055180976679817195
+  ],
+  "limitations": [
+    "Narrow literal-state extraction from a statically supported subset; not all prose.",
+    "Match at any observed main-function state does not prove correct timing, causality or whole explanation.",
+    "No-match is an annotation-review flag, not independent human adjudication.",
+    "No model training or benchmark capability gain tested."
+  ]
+}
